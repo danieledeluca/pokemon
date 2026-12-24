@@ -24,7 +24,7 @@
     "@vueuse/core": "^15.1.0",
     "eslint": "^10.17.0",
     "medium-zoom": "^1.1.2",
-    "nuxt": "^4.6.2",
+    "nuxt": "^4.7.1",
     "pinia": "^4.1.1",
     "pokenode-ts": "^5.0.3",
     "tailwindcss": "^4.3.5",
