@@ -4,7 +4,7 @@
     "config:recommended"
   ],
   "constraints": {
-    "npm": "^11.21.3"
+    "npm": "^12.2.3"
   },
   "rangeStrategy": "bump"
 }
